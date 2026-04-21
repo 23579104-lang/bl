@@ -1,0 +1,244 @@
+/* Tailwind CSS directives */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 庞门正道标题体字体 */
+@font-face {
+  font-family: '庞门正道标题体';
+  src: url('/fonts/PangMenZhengDaoQingHeiTi-1.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+.font-title {
+  font-family: '庞门正道标题体', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* Base styles */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #CBD5E1 transparent;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Component styles */
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.625rem 1rem;
+  /* border-radius: 0.5rem; */
+  color: #6B7280;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  font-size: 14px;
+}
+.sidebar-item:hover {
+  background-color: #F9FAFB;
+  color: #374151;
+}
+.sidebar-item.active {
+  background-color: #EFF6FF;
+  color: #2563EB;
+  font-weight: 500;
+  border-right: 3px solid #2563EB;
+}
+
+.card {
+  background-color: white;
+  border-radius: 0.75rem;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.06);
+  transition: box-shadow 0.2s ease;
+}
+.card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1), 0 2px 4px rgba(0,0,0,0.06);
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.625rem 1rem;
+  background-color: #2563EB;
+  color: white;
+  font-weight: 500;
+  /* border-radius: 0.5rem; */
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+.btn-primary:hover { background-color: #1D4ED8; }
+.btn-primary:active { background-color: #1E40AF; }
+.btn-primary:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px #3B82F6, 0 0 0 4px rgba(59,130,246,0.15);
+}
+
+/* 创建/新增按钮 - 公共样式 */
+.btn-create {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background: #2563EB;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.btn-create:hover {
+  background: #1D4ED8;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+}
+.btn-create:active {
+  background: #1E40AF;
+  transform: translateY(0);
+}
+.btn-create svg {
+  width: 18px;
+  height: 18px;
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.625rem 1rem;
+  background-color: white;
+  color: #334155;
+  font-weight: 500;
+  border-radius: 0.5rem;
+  border: 1px solid #CBD5E1;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.btn-secondary:hover { background-color: #F8FAFC; }
+.btn-secondary:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px #94A3B8, 0 0 0 4px rgba(148,163,184,0.15);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.125rem 0.5rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+.badge-success { background-color: #DCFCE7; color: #15803D; }
+.badge-warning { background-color: #FEF3C7; color: #B45309; }
+.badge-error { background-color: #FEE2E2; color: #B91C1C; }
+.badge-info { background-color: #DBEAFE; color: #1D4ED8; }
+.badge-neutral { background-color: #F1F5F9; color: #475569; }
+
+.phase-indicator {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  position: relative;
+}
+
+.progress-step {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  position: relative;
+}
+
+.data-card {
+  background-color: white;
+  border-radius: 0.75rem;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.06);
+  padding: 1rem;
+  cursor: pointer;
+  transition: box-shadow 0.2s ease;
+}
+.data-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1), 0 2px 4px rgba(0,0,0,0.06);
+}
+
+.input-field {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #CBD5E1;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  color: #0F172A;
+  transition: all 0.2s ease;
+}
+.input-field::placeholder { color: #94A3B8; }
+.input-field:focus {
+  outline: none;
+  border-color: #3B82F6;
+  box-shadow: 0 0 0 2px rgba(59,130,246,0.2);
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0,0,0,0.4);
+  backdrop-filter: blur(4px);
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.modal-content {
+  background-color: white;
+  border-radius: 1rem;
+  box-shadow: 0 25px 50px -12px rgba(0,0,0,0.25);
+  max-width: 32rem;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #94A3B8; }
+
+/* Utility classes for dynamic binding */
+.text-surface-900 { color: #0F172A; }
+.text-surface-700 { color: #334155; }
+.text-surface-600 { color: #475569; }
+.text-surface-500 { color: #64748B; }
+.text-surface-400 { color: #94A3B8; }
+.text-surface-300 { color: #CBD5E1; }
+.bg-surface-50 { background-color: #F8FAFC; }
+.bg-surface-100 { background-color: #F1F5F9; }
+.bg-surface-200 { background-color: #E2E8F0; }
+.border-surface-200 { border-color: #E2E8F0; }
+.border-surface-300 { border-color: #CBD5E1; }
+.border-surface-100 { border-color: #F1F5F9; }
+.hover\:bg-surface-50:hover { background-color: #F8FAFC; }
+.hover\:bg-surface-100:hover { background-color: #F1F5F9; }
+.hover\:border-surface-300:hover { border-color: #CBD5E1; }
