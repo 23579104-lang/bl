@@ -6,7 +6,15 @@ export default defineConfig({
   plugins: [vue()],
   resolve: {
     alias: {
-      '@': path.resolve(__dirname, './src')
+      '@': path.resolve(__dirname, './src'),
+      '@styles': path.resolve(__dirname, './src/styles')
+    }
+  },
+  css: {
+    preprocessorOptions: {
+      css: {
+        charset: false
+      }
     }
   },
   server: {
@@ -18,7 +26,8 @@ export default defineConfig({
     }
   },
   optimizeDeps: {
-    include: ['vue', 'vue-router', 'element-plus', '@element-plus/icons-vue']
+    include: ['vue', 'vue-router', 'element-plus', '@element-plus/icons-vue'],
+    exclude: ['@']
   },
   build: {
     target: 'es2020',

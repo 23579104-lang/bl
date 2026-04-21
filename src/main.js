@@ -5,6 +5,8 @@ import * as ElementPlusIconsVue from '@element-plus/icons-vue'
 import App from './App.vue'
 import router from './router'
 import './assets/main.css'
+import './styles/common.css'
+import './styles/components.css'
 import { db, initializeSeedData } from './db'
 
 // 初始化数据库和种子数据

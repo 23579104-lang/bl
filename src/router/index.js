@@ -13,10 +13,6 @@ import BlockchainView from '../views/workspace/BlockchainView.vue'
 import MonitorView from '../views/workspace/MonitorView.vue'
 import BillingView from '../views/workspace/BillingView.vue'
 import SystemView from '../views/workspace/SystemView.vue'
-import ComputeView from '../views/workspace/ComputeView.vue'
-import TaskDetailView from '../views/workspace/TaskDetailView.vue'
-import MyDataView from '../views/workspace/MyDataView.vue'
-import MarketplaceView from '../views/workspace/MarketplaceView.vue'
 
 // ========== BORA资产链管中心模块视图 ==========
 import DataCenterView from '../views/bora/DataCenterView.vue'
@@ -34,14 +30,10 @@ const routes = [
   // ========== 工作台与系统 ==========
   { path: '/dashboard', name: 'Dashboard', component: DashboardView },
   { path: '/data', name: 'DataCenter', component: DataCenterView },
-  { path: '/compute', name: 'Compute', component: ComputeView },
-  { path: '/task/:id', name: 'TaskDetail', component: TaskDetailView },
   { path: '/blockchain', name: 'Blockchain', component: BlockchainView },
   { path: '/monitor', name: 'Monitor', component: MonitorView },
   { path: '/billing', name: 'Billing', component: BillingView },
   { path: '/system', name: 'System', component: SystemView },
-  { path: '/my-data', name: 'MyData', component: MyDataView },
-  { path: '/marketplace', name: 'Marketplace', component: MarketplaceView },
 
   // ========== BORA资产链管中心完整路由 ==========
   {
